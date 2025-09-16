@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f1f1f1;
+    padding: 50px;
+    margin: 10px;
+    font-family: Inter;
+}
+
+p {
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    padding: 10px 0px 0px 0px;
+}
+
+#table-button {
+    background-color: black;
+    color: white; 
+    padding: 10px 3px;
+    text-decoration: none;
+    display: flex;
+    font-size: 20px;
+    border-radius: 20px;
+    font-family: Inter;
+    font-weight: bolder;
+}
+
+.button-container {
+    padding: 20px 10px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+
+th, td {
+    padding: 10px;
+}
+
+th {
+    color: white;
+    background-color: black;
+}
+
+div.tablecontainer {
+    overflow-x: auto;
+} 

@@ -1,0 +1,747 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="app.js"></script>
+    <title>Practice 3 - INF517</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>102 Etiquetas HTML</h1>
+    <p>Anthony Stuart Ciprian Hernandez</p>
+    <p>INF517 - Practica 3</p>
+    <p>Docente: Radhames Silverio</p>
+    <div class="button-container"><button id="table-button" onclick="showTable()">Show Table</button></div>
+
+    <div id="102HTML-table" hidden>
+        <table>
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Etiqueta</th>
+                    <th>Descripción</th>
+                    <th>Ejemplo</th>
+                    <th>Elemento Adicional</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>&lt;!DOCTYPE html&gt;</td>
+                    <td>Define el tipo de documento y la versión de HTML</td>
+                    <td>&lt;!DOCTYPE html&gt; ... &lt;html&gt;</td>
+                    <td>es necesario para que la pagina web se renderice correctamente</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>&lt;a&gt;</td>
+                    <td>Define un hipervínculo</td>
+                    <td>&lt;a href="https://www.ejemplo.com"&gt;Enlace&lt;/a&gt;</td>
+                    <td>Sirve para redireccionar a otras paginas, no solo los de esta web especificamente</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>&lt;abbr&gt;</td>
+                    <td>Define una abreviatura o acrónimo</td>
+                    <td>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>&lt;address&gt;</td>
+                    <td>Define información de contacto</td>
+                    <td>&lt;address&gt;Calle 123, Ciudad&lt;/address&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>&lt;area&gt;</td>
+                    <td>Define un área dentro de un mapa de imagen</td>
+                    <td>&lt;area shape="rect" coords="34,44,270,350" href="link.html"&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>&lt;article&gt;</td>
+                    <td>Define un contenido independiente</td>
+                    <td>&lt;article&gt;Contenido&lt;/article&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>&lt;aside&gt;</td>
+                    <td>Define contenido aparte del contenido principal</td>
+                    <td>&lt;aside&gt;Nota lateral&lt;/aside&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>&lt;audio&gt;</td>
+                    <td>Incorpora contenido de audio</td>
+                    <td>&lt;audio controls src="audio.mp3"&gt;&lt;/audio&gt;</td>
+                    <td>El navegador agrega un pequeño reproductor de música</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>&lt;b&gt;</td>
+                    <td>Texto en negrita sin importancia extra</td>
+                    <td>&lt;b&gt;Negrita&lt;/b&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>&lt;base&gt;</td>
+                    <td>Especifica la URL base para los enlaces</td>
+                    <td>&lt;base href="https://www.ejemplo.com/"&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>&lt;bdi&gt;</td>
+                    <td>Aísla una parte de texto para que no se vea afectada por la dirección del texto circundante</td>
+                    <td>&lt;bdi&gt;Texto&lt;/bdi&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>&lt;bdo&gt;</td>
+                    <td>Sobrescribe la dirección del texto</td>
+                    <td>&lt;bdo dir="rtl"&gt;Texto&lt;/bdo&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td>&lt;blockquote&gt;</td>
+                    <td>Define una cita en bloque</td>
+                    <td>&lt;blockquote&gt;Cita&lt;/blockquote&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td>&lt;body&gt;</td>
+                    <td>Define el cuerpo del documento</td>
+                    <td>&lt;body&gt;Contenido&lt;/body&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td>&lt;br&gt;</td>
+                    <td>Salto de línea</td>
+                    <td>&lt;br&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td>&lt;button&gt;</td>
+                    <td>Define un botón clickeable</td>
+                    <td>&lt;button&gt;Click&lt;/button&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td>&lt;canvas&gt;</td>
+                    <td>Contenedor para gráficos</td>
+                    <td>&lt;canvas id="myCanvas"&gt;&lt;/canvas&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>18</td>
+                    <td>&lt;caption&gt;</td>
+                    <td>Define el título de una tabla</td>
+                    <td>&lt;caption&gt;Título&lt;/caption&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>19</td>
+                    <td>&lt;cite&gt;</td>
+                    <td>Define el título de una obra</td>
+                    <td>&lt;cite&gt;Libro&lt;/cite&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>20</td>
+                    <td>&lt;code&gt;</td>
+                    <td>Define un fragmento de código</td>
+                    <td>&lt;code&gt;console.log('Hola')&lt;/code&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>21</td>
+                    <td>&lt;col&gt;</td>
+                    <td>Especifica propiedades de columna en una tabla</td>
+                    <td>&lt;col span="2" style="background:yellow"&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>22</td>
+                    <td>&lt;colgroup&gt;</td>
+                    <td>Agrupa columnas en una tabla</td>
+                    <td>&lt;colgroup&gt;&lt;col&gt;&lt;/colgroup&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>23</td>
+                    <td>&lt;data&gt;</td>
+                    <td>Vincula un contenido a un valor de máquina</td>
+                    <td>&lt;data value="123"&gt;Producto&lt;/data&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>24</td>
+                    <td>&lt;datalist&gt;</td>
+                    <td>Lista de opciones predefinidas para controles de entrada</td>
+                    <td>&lt;datalist id="opciones"&gt;&lt;option value="A"&gt;&lt;/datalist&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>25</td>
+                    <td>&lt;dd&gt;</td>
+                    <td>Define una descripción en una lista de definiciones</td>
+                    <td>&lt;dd&gt;Descripción&lt;/dd&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>26</td>
+                    <td>&lt;del&gt;</td>
+                    <td>Texto eliminado</td>
+                    <td>&lt;del&gt;Texto eliminado&lt;/del&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>27</td>
+                    <td>&lt;details&gt;</td>
+                    <td>Define detalles adicionales que el usuario puede mostrar u ocultar</td>
+                    <td>&lt;details&gt;Más info&lt;/details&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>28</td>
+                    <td>&lt;dfn&gt;</td>
+                    <td>Define un término</td>
+                    <td>&lt;dfn&gt;Término&lt;/dfn&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>29</td>
+                    <td>&lt;dialog&gt;</td>
+                    <td>Define un cuadro de diálogo</td>
+                    <td>&lt;dialog open&gt;Hola&lt;/dialog&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>30</td>
+                    <td>&lt;div&gt;</td>
+                    <td>Contenedor genérico</td>
+                    <td>&lt;div&gt;Contenido&lt;/div&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>31</td>
+                    <td>&lt;dl&gt;</td>
+                    <td>Lista de definiciones</td>
+                    <td>&lt;dl&gt;&lt;dt&gt;Término&lt;/dt&gt;&lt;dd&gt;Definición&lt;/dd&gt;&lt;/dl&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>32</td>
+                    <td>&lt;dt&gt;</td>
+                    <td>Define un término en una lista de definiciones</td>
+                    <td>&lt;dt&gt;Término&lt;/dt&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>33</td>
+                    <td>&lt;em&gt;</td>
+                    <td>Texto enfatizado</td>
+                    <td>&lt;em&gt;Importante&lt;/em&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>34</td>
+                    <td>&lt;embed&gt;</td>
+                    <td>Incorpora contenido externo</td>
+                    <td>&lt;embed src="archivo.pdf"&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>35</td>
+                    <td>&lt;fieldset&gt;</td>
+                    <td>Agrupa controles en un formulario</td>
+                    <td>&lt;fieldset&gt;Campos&lt;/fieldset&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>36</td>
+                    <td>&lt;figcaption&gt;</td>
+                    <td>Define el título de una figura</td>
+                    <td>&lt;figcaption&gt;Descripción&lt;/figcaption&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>37</td>
+                    <td>&lt;figure&gt;</td>
+                    <td>Contenedor para ilustraciones</td>
+                    <td>&lt;figure&gt;Imagen&lt;/figure&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>38</td>
+                    <td>&lt;footer&gt;</td>
+                    <td>Pie de página</td>
+                    <td>&lt;footer&gt;Pie&lt;/footer&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>39</td>
+                    <td>&lt;form&gt;</td>
+                    <td>Define un formulario</td>
+                    <td>&lt;form&gt;Campos&lt;/form&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>40</td>
+                    <td>&lt;h1&gt; a &lt;h6&gt;</td>
+                    <td>Encabezados de diferentes niveles</td>
+                    <td>&lt;h1&gt;Título&lt;/h1&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>41</td>
+                    <td>&lt;head&gt;</td>
+                    <td>Contiene metadatos del documento</td>
+                    <td>&lt;head&gt;Meta&lt;/head&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>42</td>
+                    <td>&lt;header&gt;</td>
+                    <td>Encabezado de sección o página</td>
+                    <td>&lt;header&gt;Encabezado&lt;/header&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>43</td>
+                    <td>&lt;hr&gt;</td>
+                    <td>Línea horizontal</td>
+                    <td>&lt;hr&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>44</td>
+                    <td>&lt;html&gt;</td>
+                    <td>Elemento raíz de un documento HTML</td>
+                    <td>&lt;html&gt;...&lt;/html&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>45</td>
+                    <td>&lt;i&gt;</td>
+                    <td>Texto en cursiva</td>
+                    <td>&lt;i&gt;Cursiva&lt;/i&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>46</td>
+                    <td>&lt;iframe&gt;</td>
+                    <td>Incorpora otro documento HTML</td>
+                    <td>&lt;iframe src="pagina.html"&gt;&lt;/iframe&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>47</td>
+                    <td>&lt;img&gt;</td>
+                    <td>Incorpora una imagen</td>
+                    <td>&lt;img src="imagen.jpg" alt="Descripción"&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>48</td>
+                    <td>&lt;input&gt;</td>
+                    <td>Campo de entrada de datos</td>
+                    <td>&lt;input type="text"&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>49</td>
+                    <td>&lt;ins&gt;</td>
+                    <td>Texto insertado</td>
+                    <td>&lt;ins&gt;Texto nuevo&lt;/ins&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>50</td>
+                    <td>&lt;kbd&gt;</td>
+                    <td>Entrada del teclado</td>
+                    <td>&lt;kbd&gt;Ctrl+C&lt;/kbd&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>51</td>
+                    <td>&lt;label&gt;</td>
+                    <td>Etiqueta para un elemento de formulario</td>
+                    <td>&lt;label for="nombre"&gt;Nombre&lt;/label&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>52</td>
+                    <td>&lt;legend&gt;</td>
+                    <td>Título de un fieldset</td>
+                    <td>&lt;legend&gt;Información&lt;/legend&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>53</td>
+                    <td>&lt;li&gt;</td>
+                    <td>Elemento de lista</td>
+                    <td>&lt;li&gt;Elemento&lt;/li&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>54</td>
+                    <td>&lt;link&gt;</td>
+                    <td>Vincula recursos externos</td>
+                    <td>&lt;link rel="stylesheet" href="estilos.css"&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>55</td>
+                    <td>&lt;main&gt;</td>
+                    <td>Contenido principal</td>
+                    <td>&lt;main&gt;Principal&lt;/main&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>56</td>
+                    <td>&lt;map&gt;</td>
+                    <td>Define un mapa de imagen</td>
+                    <td>&lt;map name="mapa"&gt;&lt;/map&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>57</td>
+                    <td>&lt;mark&gt;</td>
+                    <td>Resalta texto</td>
+                    <td>&lt;mark&gt;Importante&lt;/mark&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>58</td>
+                    <td>&lt;menu&gt;</td>
+                    <td>Lista de comandos</td>
+                    <td>&lt;menu&gt;&lt;li&gt;Opción&lt;/li&gt;&lt;/menu&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>59</td>
+                    <td>&lt;meta&gt;</td>
+                    <td>Metadatos del documento</td>
+                    <td>&lt;meta charset="UTF-8"&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>60</td>
+                    <td>&lt;meter&gt;</td>
+                    <td>Medidor escalar</td>
+                    <td>&lt;meter value="2" min="0" max="10"&gt;2 de 10&lt;/meter&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>61</td>
+                    <td>&lt;nav&gt;</td>
+                    <td>Sección de navegación</td>
+                    <td>&lt;nav&gt;Menú&lt;/nav&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>62</td>
+                    <td>&lt;noscript&gt;</td>
+                    <td>Contenido alternativo para usuarios sin JavaScript</td>
+                    <td>&lt;noscript&gt;Activa JS&lt;/noscript&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>63</td>
+                    <td>&lt;object&gt;</td>
+                    <td>Incorpora objetos externos</td>
+                    <td>&lt;object data="archivo.swf"&gt;&lt;/object&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>64</td>
+                    <td>&lt;ol&gt;</td>
+                    <td>Lista ordenada</td>
+                    <td>&lt;ol&gt;&lt;li&gt;Uno&lt;/li&gt;&lt;/ol&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>65</td>
+                    <td>&lt;optgroup&gt;</td>
+                    <td>Agrupa opciones en un select</td>
+                    <td>&lt;optgroup label="Grupo"&gt;&lt;option&gt;Opción&lt;/option&gt;&lt;/optgroup&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>66</td>
+                    <td>&lt;option&gt;</td>
+                    <td>Opción en un select</td>
+                    <td>&lt;option value="1"&gt;Uno&lt;/option&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>67</td>
+                    <td>&lt;output&gt;</td>
+                    <td>Resultado de un cálculo</td>
+                    <td>&lt;output&gt;42&lt;/output&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>68</td>
+                    <td>&lt;p&gt;</td>
+                    <td>Párrafo</td>
+                    <td>&lt;p&gt;Texto&lt;/p&gt;</td>
+                    <td>Sirve para añadir texto a la pagina</td>
+                </tr>
+                <tr>
+                    <td>69</td>
+                    <td>&lt;param&gt;</td>
+                    <td>Parámetro para objetos</td>
+                    <td>&lt;param name="autoplay" value="true"&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>70</td>
+                    <td>&lt;picture&gt;</td>
+                    <td>Contenedor para imágenes responsivas</td>
+                    <td>&lt;picture&gt;&lt;img src="img.jpg"&gt;&lt;/picture&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>71</td>
+                    <td>&lt;pre&gt;</td>
+                    <td>Texto preformateado</td>
+                    <td>&lt;pre&gt;Texto&lt;/pre&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>72</td>
+                    <td>&lt;progress&gt;</td>
+                    <td>Barra de progreso</td>
+                    <td>&lt;progress value="70" max="100"&gt;70%&lt;/progress&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>73</td>
+                    <td>&lt;q&gt;</td>
+                    <td>Cita corta</td>
+                    <td>&lt;q&gt;Cita&lt;/q&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>74</td>
+                    <td>&lt;rp&gt;</td>
+                    <td>Texto alternativo para navegadores que no soportan ruby</td>
+                    <td>&lt;rp&gt;(&lt;/rp&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>75</td>
+                    <td>&lt;rt&gt;</td>
+                    <td>Texto de anotación en ruby</td>
+                    <td>&lt;rt&gt;Anotación&lt;/rt&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>76</td>
+                    <td>&lt;ruby&gt;</td>
+                    <td>Anotaciones para caracteres asiáticos</td>
+                    <td>&lt;ruby&gt;漢&lt;rt&gt;Kan&lt;/rt&gt;&lt;/ruby&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>77</td>
+                    <td>&lt;s&gt;</td>
+                    <td>Texto que ya no es relevante</td>
+                    <td>&lt;s&gt;Obsoleto&lt;/s&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>78</td>
+                    <td>&lt;samp&gt;</td>
+                    <td>Salida de un programa</td>
+                    <td>&lt;samp&gt;Resultado&lt;/samp&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>79</td>
+                    <td>&lt;script&gt;</td>
+                    <td>Incorpora o referencia código JavaScript</td>
+                    <td>&lt;script&gt;alert('Hola')&lt;/script&gt;</td>
+                    <td>Sirve para linkear tu codigo de javascript</td>
+                </tr>
+                <tr>
+                    <td>80</td>
+                    <td>&lt;section&gt;</td>
+                    <td>Sección de un documento</td>
+                    <td>&lt;section&gt;Sección&lt;/section&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>81</td>
+                    <td>&lt;select&gt;</td>
+                    <td>Lista desplegable</td>
+                    <td>&lt;select&gt;&lt;option&gt;Uno&lt;/option&gt;&lt;/select&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>82</td>
+                    <td>&lt;small&gt;</td>
+                    <td>Texto pequeño</td>
+                    <td>&lt;small&gt;Nota&lt;/small&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>83</td>
+                    <td>&lt;source&gt;</td>
+                    <td>Fuente para multimedia</td>
+                    <td>&lt;source src="audio.mp3" type="audio/mpeg"&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>84</td>
+                    <td>&lt;span&gt;</td>
+                    <td>Contenedor en línea</td>
+                    <td>&lt;span&gt;Texto&lt;/span&gt;</td>
+                    <td>Los motores de busqueda lo usan para resaltar texto, y los desarrolladores pueden usarlo para aplicar estilos específicos.</td>
+                </tr>
+                <tr>
+                    <td>85</td>
+                    <td>&lt;strong&gt;</td>
+                    <td>Texto importante</td>
+                    <td>&lt;strong&gt;Importante&lt;/strong&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>86</td>
+                    <td>&lt;style&gt;</td>
+                    <td>Define estilos CSS</td>
+                    <td>&lt;style&gt;body {color: red;}&lt;/style&gt;</td>
+                    <td>Tambien puedes enlazar tu codigo .css</td>
+                </tr>
+                <tr>
+                    <td>87</td>
+                    <td>&lt;sub&gt;</td>
+                    <td>Texto subíndice</td>
+                    <td>&lt;sub&gt;H&lt;sub&gt;2&lt;/sub&gt;O&lt;/sub&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>88</td>
+                    <td>&lt;summary&gt;</td>
+                    <td>Título para details</td>
+                    <td>&lt;summary&gt;Ver más&lt;/summary&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>89</td>
+                    <td>&lt;sup&gt;</td>
+                    <td>Texto superíndice</td>
+                    <td>&lt;sup&gt;E=mc&lt;sup&gt;2&lt;/sup&gt;&lt;/sup&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>90</td>
+                    <td>&lt;svg&gt;</td>
+                    <td>Gráficos vectoriales</td>
+                    <td>&lt;svg width="100" height="100"&gt;&lt;circle cx="50" cy="50" r="40"/&gt;&lt;/svg&gt;</td>
+                    <td>Es similar a &lt;img&gt;, pero se utiliza para gráficos en formato vectorial.</td>
+                </tr>
+                <tr>
+                    <td>91</td>
+                    <td>&lt;table&gt;</td>
+                    <td>Tabla</td>
+                    <td>&lt;table&gt;&lt;tr&gt;&lt;td&gt;Celda&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>92</td>
+                    <td>&lt;tbody&gt;</td>
+                    <td>Cuerpo de la tabla</td>
+                    <td>&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;Celda&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>93</td>
+                    <td>&lt;td&gt;</td>
+                    <td>Celda de tabla</td>
+                    <td>&lt;td&gt;Celda&lt;/td&gt;</td>
+                    <td>Cada tr agregado se fija automaticamente a su fila correspondiente</td>
+                </tr>
+                <tr>
+                    <td>94</td>
+                    <td>&lt;template&gt;</td>
+                    <td>Plantilla de contenido reutilizable</td>
+                    <td>&lt;template&gt;&lt;p&gt;Plantilla&lt;/p&gt;&lt;/template&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>95</td>
+                    <td>&lt;textarea&gt;</td>
+                    <td>Área de texto multilínea</td>
+                    <td>&lt;textarea&gt;Texto&lt;/textarea&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>96</td>
+                    <td>&lt;tfoot&gt;</td>
+                    <td>Pie de tabla</td>
+                    <td>&lt;tfoot&gt;&lt;tr&gt;&lt;td&gt;Pie&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>97</td>
+                    <td>&lt;th&gt;</td>
+                    <td>Celda de encabezado de tabla</td>
+                    <td>&lt;th&gt;Encabezado&lt;/th&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>98</td>
+                    <td>&lt;thead&gt;</td>
+                    <td>Encabezado de tabla</td>
+                    <td>&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Encabezado&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>99</td>
+                    <td>&lt;time&gt;</td>
+                    <td>Fecha u hora</td>
+                    <td>&lt;time datetime="2025-09-16"&gt;16 de septiembre de 2025&lt;/time&gt;</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>100</td>
+                    <td>&lt;title&gt;</td>
+                    <td>Título del documento</td>
+                    <td>&lt;title&gt;Mi página&lt;/title&gt;</td>
+                    <td>El titulo se muestra en los navegadores de internet</td>
+                </tr>
+                <tr>
+                    <td>101</td>
+                    <td>&lt;tr&gt;</td>
+                    <td>Fila de tabla</td>
+                    <td>&lt;tr&gt;&lt;td&gt;Celda&lt;/td&gt;&lt;/tr&gt;</td>
+                    <td>Tr define las filas de la tabla</td>
+                </tr>
+                <tr>
+                    <td>102</td>
+                    <td>&lt;track&gt;</td>
+                    <td>Pistas de texto para medios</td>
+                    <td>&lt;track kind="subtitles" src="subtitulos.vtt"&gt;</td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
